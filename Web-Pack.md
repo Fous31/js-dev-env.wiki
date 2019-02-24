@@ -16,5 +16,8 @@ module.exports = {
   }
 }`
 
+notion de module pour appliquer de transformation sur de fichier (babel par exemple)
+
+
 
 
