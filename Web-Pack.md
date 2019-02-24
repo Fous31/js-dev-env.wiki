@@ -18,6 +18,8 @@ module.exports = {
 
 notion de module pour appliquer de transformation sur de fichier (babel par exemple)
 
+uglify : plugin pour minifier le code
+source-map : pour retrouver le fichier source lors du debuagge
 
 
 
