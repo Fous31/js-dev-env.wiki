@@ -1,6 +1,6 @@
 ## Editor config
 
-Ajout d'un fichier .editorConfigor à la racine du projet
+Ajout d'un fichier .editorconfig à la racine du projet
 
 Site d'explication : https://editorconfig.org/
 
