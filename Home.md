@@ -1,4 +1,4 @@
-[Editor](#editor-config)
+[Editor Config](editor config)
 
 ## Package manager
 npm
